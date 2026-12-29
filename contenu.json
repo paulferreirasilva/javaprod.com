@@ -1,0 +1,67 @@
+{
+  "nom": "Paul Ferreira Silva",
+  "marque": "Javaprod",
+  "metier": "Tech lead Java freelance",
+  "titre": "Tech lead Java",
+  "intro": "J'aide les équipes à construire des applications Java solides, à faire circuler leurs données et à livrer plus souvent.",
+  "lieu": "Pays basque et à distance",
+  "bouton": "Parlons de votre projet",
+  "email": "contact@javaprod.com",
+  "telephone": "",
+  "linkedin": "",
+  "expertises_titre": "Mon expertise",
+  "expertises": [
+    {
+      "icone": "java",
+      "titre": "Tech lead Java",
+      "texte": "Architecture, choix techniques, revues de code et accompagnement des développeurs. Je continue de coder avec l'équipe."
+    },
+    {
+      "icone": "data",
+      "titre": "Data",
+      "texte": "Collecte, transformation et mise à disposition des données, avec des traitements que l'on peut rejouer et surveiller."
+    },
+    {
+      "icone": "kafka",
+      "titre": "Kafka",
+      "texte": "Conception des topics et des schémas, producteurs et consommateurs Java, reprise sur erreur et suivi du retard."
+    },
+    {
+      "icone": "auto",
+      "titre": "Automatisation",
+      "texte": "Les tâches répétitives deviennent des scripts et des outils : tests, environnements, contrôles, exploitation."
+    },
+    {
+      "icone": "cicd",
+      "titre": "CI/CD",
+      "texte": "Des chaînes de déploiement rapides et lisibles, pour livrer souvent et revenir en arrière facilement."
+    }
+  ],
+  "missions_titre": "Comment je peux intervenir",
+  "missions": [
+    {
+      "titre": "Mener une équipe",
+      "texte": "Je prends le rôle de tech lead sur un projet Java, du cadrage à la mise en production."
+    },
+    {
+      "titre": "Renforcer un projet",
+      "texte": "Je rejoins votre équipe sur un sujet précis : flux Kafka, traitement de données ou chaîne CI/CD."
+    },
+    {
+      "titre": "Faire le point",
+      "texte": "J'examine l'existant et vous remets des priorités claires, avec les actions à mener en premier."
+    }
+  ],
+  "references_titre": "Missions récentes",
+  "references": [],
+  "contact_titre": "Parlons de votre projet",
+  "contact_texte": "Décrivez-moi le contexte, la durée et la date de démarrage.",
+  "contact_bouton": "Écrire un e-mail",
+  "mentions_legales": [
+    "Éditeur : JAVAPROD, EURL au capital de 1 000 €, 9 impasse Aldabidea, 64480 Ustaritz. RCS Bayonne 827 776 626. TVA intracommunautaire FR07 827776626.",
+    "Directeur de la publication : Paulo Ferreira Silva, gérant.",
+    "Téléphone : à compléter.",
+    "Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (support.github.com).",
+    "Ce site ne dépose aucun cookie et ne mesure pas l'audience."
+  ]
+}
