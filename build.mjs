@@ -16,7 +16,7 @@ const icon = k => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${icon
 const li = x => `<li>${x.icone ? icon(x.icone) : ''}<h3>${x.titre}</h3><p>${x.texte}</p></li>`;
 const list = (l, k) => `<ul class="${k}">${each(l, li)}</ul>`;
 const nav = `<nav><a class="logo" href="#haut">${c.marque}</a><a href="#expertise">Expertise</a><a href="#missions">Missions</a><a href="#contact">Contact</a></nav>`;
-const intro = `<h1>${c.titre}</h1><p class="lead">${c.intro}</p><div class="cta"><a class="btn" href="#contact">${c.bouton}</a><span>${c.nom}<br>${c.lieu}</span></div>`;
+const intro = `<h1>${c.titre}</h1><p class="lead">${c.intro}</p><div class="cta"><a class="btn" href="#contact">${c.bouton}</a></div>`;
 const refs = c.references.length ? `<section><h2>${c.references_titre}</h2>${list(c.references, 'three')}</section>` : '';
 const contact = `<section id="contact"><div><h2>${c.contact_titre}</h2><p>${c.contact_texte}</p></div>
 <div class="write"><a class="btn" href="mailto:${c.email}">${c.contact_bouton}</a><p class="addr"><span id="mail">${c.email}</span><button id="copy" type="button">Copier</button></p>${c.telephone ? `<p><a href="tel:${c.telephone.replace(/\s/g, '')}">${c.telephone}</a></p>` : ''}${c.linkedin ? `<p><a href="${c.linkedin}">LinkedIn</a></p>` : ''}</div></section>`;
@@ -25,8 +25,8 @@ const script = `<script>{const b=document.getElementById('copy'),m=document.getE
 
 const page = (font, file, css, body) => `<!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><title>${c.marque}, ${c.metier}</title>
-<meta name="description" content="${c.nom}, ${c.metier}. ${c.intro}">
-<meta name="claude:search" content="Site d'une page d'un tech lead Java freelance : expertises Java, data, Kafka, automatisation et CI/CD, types de mission et contact. Fond blanc, texte sombre et faisceau de lignes bleues à angles arrondis. Autres noms : site vitrine, portfolio freelance, landing page.">
+<meta name="description" content="${c.metier}. ${c.intro}">
+<meta name="claude:search" content="Site d'une page d'un lead technique Java freelance : expertises Java, data, Kafka, automatisation et CI/CD, types de mission et contact. Fond blanc, texte sombre et faisceau de lignes bleues à angles arrondis. Autres noms : site vitrine, portfolio freelance, landing page.">
 <link rel="canonical" href="https://javaprod.com/"><meta property="og:title" content="${c.titre}"><meta property="og:description" content="${c.intro}"><meta property="og:url" content="https://javaprod.com/"><meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1424'/%3E%3Cpath d='M9 6v5a6 6 0 0 0 6 6h2a6 6 0 0 1 6 6v3' fill='none' stroke='%237f9bff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1"><style>
@@ -35,12 +35,12 @@ const page = (font, file, css, body) => `<!DOCTYPE html>
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
 body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:400 17px/1.6 "${font}",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}a{color:inherit}
-h1,h2{font-weight:500;letter-spacing:-.035em;text-wrap:balance}h1{font-size:clamp(40px,5.4vw,64px);line-height:1.06}h2{font-size:clamp(28px,3.2vw,38px);line-height:1.15}
+h1,h2{font-weight:500;letter-spacing:-.035em;text-wrap:balance}h1{font-size:clamp(38px,4.4vw,56px);line-height:1.06;text-wrap:wrap}h2{font-size:clamp(28px,3.2vw,38px);line-height:1.15}
 h3{font-size:18px;font-weight:600;line-height:1.35;letter-spacing:-.01em}li p,#contact p{color:var(--soft)}li p{font-size:16px;margin-top:6px}
 nav{position:relative;z-index:2;display:flex;align-items:center;gap:32px;height:76px;padding-inline:var(--g);font-size:16px}
 nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none;color:var(--soft)}nav a:hover{color:var(--ink)}nav .logo{margin-right:auto;color:var(--ink);font-weight:600;font-size:19px;letter-spacing:-.02em}
 .lead{font-size:20px;line-height:1.5;color:var(--soft);max-width:29em;margin-top:22px;text-wrap:pretty}
-.cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-top:34px}.cta span{font-size:15px;line-height:1.4;color:var(--soft)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px 22px;margin-top:34px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--ink);color:#fff;font-size:16px;font-weight:500;text-decoration:none;transition:background .15s}.btn:hover{background:#2b3550}
 section{padding:clamp(64px,8vw,112px) var(--g)}
 .ic{display:block;width:26px;height:26px;margin-bottom:18px;fill:none;stroke:var(--blue);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}

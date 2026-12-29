@@ -1,10 +1,8 @@
 {
-  "nom": "Paul Ferreira Silva",
   "marque": "Javaprod",
-  "metier": "Tech lead Java freelance",
-  "titre": "Tech lead Java",
+  "metier": "Lead technique Java freelance",
+  "titre": "Lead technique Java",
   "intro": "J'aide les équipes à construire des applications Java solides, à faire circuler leurs données et à livrer plus souvent.",
-  "lieu": "Pays basque et à distance",
   "bouton": "Parlons de votre projet",
   "email": "contact@javaprod.com",
   "telephone": "",
@@ -13,7 +11,7 @@
   "expertises": [
     {
       "icone": "java",
-      "titre": "Tech lead Java",
+      "titre": "Lead technique Java",
       "texte": "Architecture, choix techniques, revues de code et accompagnement des développeurs. Je continue de coder avec l'équipe."
     },
     {
@@ -41,7 +39,7 @@
   "missions": [
     {
       "titre": "Mener une équipe",
-      "texte": "Je prends le rôle de tech lead sur un projet Java, du cadrage à la mise en production."
+      "texte": "Je prends le rôle de lead technique sur un projet Java, du cadrage à la mise en production."
     },
     {
       "titre": "Renforcer un projet",
